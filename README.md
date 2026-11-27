@@ -170,4 +170,5 @@ When either limit is reached, fix the source of the loop before resetting the bu
 
 Ask the admin connector to create a settings link. Open it, register another name and session ID, then select that chat as the active destination. The first registration becomes active if there is no destination yet. Switching affects newly accepted notifications. Queued deliveries and retries keep the destination they had when accepted.
 
-A connector configured with `MCP_TOKEN` can list registered chats and check receipts. The admin connector can issue temporary settings links; configuration changes happen on the browser page. For optional CLI setup, webhook formats, and troubleshooting, see the [operations guide](docs/operations.md).
+A connector configured with `MCP_TOKEN` can list registered chats and check receipts. The admin connector can issue temporary settings links; 
+configuration changes happen on the browser page. For optional CLI setup, webhook formats, and troubleshooting, see the [operations guide](docs/operations.md).
