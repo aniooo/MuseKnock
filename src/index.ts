@@ -231,6 +231,7 @@ mcp.use(
 )
 mcp.all('/', (c) => handleMcp(c.req.raw, inbox(c.env), c.get('role')))
 app.route('/mcp', mcp)
+app.get('/', (c) => c.text('MuseKnock is running'))
 
 export default {
   fetch: app.fetch,
